@@ -1,390 +1,390 @@
 {
  "source": "India Meteorological Department, Met Centre Bhubaneswar",
  "source_url": "https://mausam.imd.gov.in/bhubaneswar/",
- "fetched_at": "2026-11-20T17:09:43Z",
+ "fetched_at": "2026-12-03T10:33:51Z",
  "bulletin": {
   "kind": "Mid-day",
-  "date": "2026-11-20",
-  "time": "14:30",
+  "date": "2026-12-03",
+  "time": "13:00",
   "summary": {
    "synoptic": "",
-   "observed": "Light to Moderate rainfall has occurred at most places with Extremely Heavy Rainfall at one or two places over the districts of GANJAM, Heavy to Very Heavy Rainfall at one or two places over the districts of GANJAM, BHADRAK, PURI, JAGATSINGHPUR, DHENKENAL, KENDRAPADA, KATAKA, MAYURBHANJ, KANDHAMALA, BALESHWAR & GAJAPATI districts of Odisha.",
-   "extremes": "The highest maximum temperature was 31.0°C while the lowest minimum temperature was 13.0°C at SONEPUR over the plains of Odisha.",
-   "bhubaneswar": "Generally cloudy sky with intermittent rain. Maximum and minimum temperature very likely to be around 24℃ and 20℃ respectively.",
-   "fishermen": "Day 1 & Day 2  (20.11.2026 to 21.11.2026) Wind warning: - Along and Off South Odisha Coast: - Gale wind speed reaching 60-70 kmph gusting to 80 kmph is prevailing and It will decrease becoming Squally wind speed reaching 40-50 kmph gusting "
+   "observed": "Dry weather prevailed over the districts of Odisha. Minimum temperatures observed an appreciable rise by about 2-4°C at one or two places over the districts of South Odisha and no large change elsewhere over the districts of Odisha. They were markedly above normal by about 5-6°C at one or two places over the districts of Interior Odisha, appreciably above normal by about 3-5°C at many places over ",
+   "extremes": "The highest maximum temperature was 31.8°C at SONEPUR, while the lowest minimum temperature was 13.6°C at NAWARANGPUR over the plains of Odisha.",
+   "bhubaneswar": "Fog or mist in the morning and mainly clear sky later. Maximum and minimum temperature very likely to be around 31oC and 17 oC respectively.",
+   "fishermen": "Day 1 to Day 5  (03.12.2026 to 07.12.2026) NIL"
   },
   "days": [
    {
-    "date": "2026-11-20",
+    "date": "2026-12-03",
     "rain": {},
     "warn": {}
    },
    {
-    "date": "2026-11-21",
+    "date": "2026-12-04",
     "rain": {},
     "warn": {}
    },
    {
-    "date": "2026-11-22",
+    "date": "2026-12-05",
     "rain": {},
     "warn": {}
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-12-06",
     "rain": {},
     "warn": {}
    },
    {
-    "date": "2026-11-24",
+    "date": "2026-12-07",
     "rain": {},
     "warn": {}
    },
    {
-    "date": "2026-11-25",
+    "date": "2026-12-08",
     "rain": {},
     "warn": {}
    },
    {
-    "date": "2026-11-26",
+    "date": "2026-12-09",
     "rain": {},
     "warn": {}
    }
   ]
  },
  "obs": {
-  "date": "2026-11-20",
+  "date": "2026-12-03",
   "stations": {
    "Baleshwar": [
     [
      "Baleshwar",
-     21.5,
-     18.1,
-     98,
-     47.2
+     29.0,
+     16.4,
+     71,
+     0.0
     ]
    ],
    "Bhadrak": [
     [
      "Chandbali",
-     22.4,
-     20.9,
-     96,
-     119.2
+     28.8,
+     18.8,
+     79,
+     0.0
     ],
     [
      "Bhadrak",
-     23.5,
-     18.0,
-     91,
-     49.0
+     30.0,
+     null,
+     null,
+     null
     ]
    ],
    "Kataka": [
     [
      "Cuttack",
-     22.8,
-     17.2,
-     98,
-     33.4
+     28.0,
+     15.4,
+     81,
+     0.0
     ]
    ],
    "Jagatsinghapur": [
     [
      "Paradip",
-     23.1,
-     21.7,
-     93,
-     93.2
+     31.2,
+     18.8,
+     80,
+     0.0
     ],
     [
      "Jagatsinghpur",
-     24.0,
-     21.2,
-     97,
-     49.2
+     29.0,
+     20.6,
+     84,
+     0.0
     ]
    ],
    "Khordha": [
     [
      "Bhubaneswar",
-     21.4,
-     20.0,
-     98,
-     33.8
+     30.6,
+     17.1,
+     74,
+     0.0
     ],
     [
      "Khordha",
-     25.0,
+     31.0,
      16.0,
-     75,
-     26.0
+     76,
+     0.0
     ]
    ],
    "Ganjam": [
     [
      "Gopalpur",
-     21.0,
-     20.7,
-     98,
-     189.6
+     28.2,
+     19.5,
+     91,
+     0.0
     ],
     [
      "Chhatrapur",
-     20.8,
-     19.4,
-     96,
-     139.2
+     28.5,
+     19.6,
+     74,
+     0.0
     ]
    ],
    "Puri": [
     [
      "Puri",
-     21.6,
-     20.8,
-     98,
-     78.6
+     30.8,
+     20.2,
+     71,
+     0.0
     ]
    ],
    "Anugola": [
     [
      "Angul",
-     21.9,
-     20.0,
-     91,
-     22.0
+     29.6,
+     17.8,
+     82,
+     0.0
     ],
     [
      "Talcher",
-     25.0,
+     28.0,
      null,
-     88,
-     13.0
+     84,
+     0.0
     ]
    ],
    "Mayurbhanj": [
     [
      "Baripada",
-     24.0,
-     19.6,
-     100,
-     46.0
+     28.0,
+     17.0,
+     80,
+     0.0
     ]
    ],
    "Jharsuguda": [
     [
      "Jharsuguda",
-     27.6,
-     17.6,
-     93,
-     10.4
+     30.3,
+     16.8,
+     89,
+     0.0
     ]
    ],
    "Kendujhar": [
     [
      "Keonjhar",
-     20.9,
-     16.8,
-     98,
-     18.2
+     27.1,
+     16.4,
+     71,
+     0.0
     ]
    ],
    "Sambalpur": [
     [
      "Sambalpur",
-     26.0,
-     18.2,
-     93,
-     10.1
+     29.0,
+     16.8,
+     89,
+     0.0
     ],
     [
      "Hirakud",
-     25.2,
-     19.0,
-     96,
-     12.4
+     28.6,
+     18.0,
+     93,
+     0.0
     ]
    ],
    "Sundaragada": [
     [
      "Sundargarh",
      30.0,
-     19.0,
+     18.0,
      95,
-     3.2
+     0.0
     ],
     [
      "Rourkela",
-     26.5,
-     17.9,
-     94,
-     9.2
+     28.3,
+     14.8,
+     88,
+     0.0
     ]
    ],
    "Kalahandi": [
     [
      "Bhawanipatna",
-     24.6,
-     17.9,
-     96,
-     16.2
+     29.8,
+     17.0,
+     84,
+     0.0
     ]
    ],
    "Balangir": [
     [
      "Balangir",
-     23.5,
-     17.0,
-     94,
-     28.0
+     30.2,
+     17.5,
+     85,
+     0.0
     ],
     [
      "Titlagarh",
-     24.4,
-     19.5,
-     94,
-     19.3
+     28.5,
+     19.0,
+     91,
+     0.0
     ]
    ],
    "Koraput": [
     [
      "Koraput",
-     24.2,
-     15.0,
-     79,
-     1.0
+     27.2,
+     15.6,
+     65,
+     0.0
     ]
    ],
    "Kandhamala": [
     [
      "Phulbani",
-     20.4,
-     15.5,
-     94,
-     18.8
+     27.6,
+     15.0,
+     90,
+     0.0
     ],
     [
      "Daringibadi",
-     23.5,
-     16.0,
-     96,
-     67.0
+     26.0,
+     14.0,
+     86,
+     0.0
     ]
    ],
    "Malkangiri": [
     [
      "Malkangiri",
-     28.0,
-     20.4,
-     79,
+     30.6,
+     18.8,
+     80,
      0.0
     ]
    ],
    "Subarnapur": [
     [
      "Sonepur",
-     31.0,
-     13.0,
-     96,
-     27.4
+     31.8,
+     19.6,
+     80,
+     0.0
     ]
    ],
    "Nayagada": [
     [
      "Nayagarh",
-     22.0,
-     19.0,
-     100,
-     38.0
+     null,
+     17.5,
+     79,
+     0.0
     ]
    ],
    "Boudh": [
     [
      "Boudh",
-     28.2,
-     16.6,
-     81,
-     17.0
+     26.6,
+     15.0,
+     78,
+     0.0
     ]
    ],
    "Gajapati": [
     [
      "Paralakhemundi",
-     29.0,
-     17.0,
+     31.2,
+     17.8,
      91,
-     11.9
+     0.0
     ]
    ],
    "Rayagada": [
     [
      "Rayagada",
-     24.2,
-     18.4,
-     89,
-     5.0
+     29.0,
+     17.0,
+     86,
+     0.0
     ]
    ],
    "Jajapur": [
     [
      "Jajpur",
-     24.5,
-     18.4,
-     88,
-     40.5
+     30.5,
+     17.5,
+     87,
+     0.0
     ]
    ],
    "Dhenkanal": [
     [
      "Dhenkanal",
-     28.6,
-     21.5,
-     96,
-     43.0
+     30.0,
+     17.0,
+     92,
+     0.0
     ]
    ],
    "Baragada": [
     [
      "Bargarh",
-     27.6,
-     17.6,
-     91,
-     18.6
+     28.4,
+     17.2,
+     87,
+     0.0
     ]
    ],
    "Debagada": [
     [
      "Deogarh",
-     21.2,
-     19.6,
-     96,
-     9.0
+     27.8,
+     16.6,
+     85,
+     0.0
     ]
    ],
    "Nuapada": [
     [
      "Nuapada",
-     29.0,
-     18.5,
-     70,
-     18.2
+     28.0,
+     15.5,
+     71,
+     0.0
     ]
    ],
    "Nabarangpur": [
     [
      "Nawarangpur",
-     28.0,
-     14.6,
+     30.0,
+     13.6,
      89,
-     2.0
+     0.0
     ]
    ],
    "Kendrapada": [
     [
      "Kendrapada",
-     24.0,
-     22.0,
-     89,
-     69.0
+     31.0,
+     20.0,
+     81,
+     0.0
     ]
    ]
   }
